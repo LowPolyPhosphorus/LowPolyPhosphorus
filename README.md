@@ -7,8 +7,8 @@
 
 ## recent activity
 
-- [`GlassKit`](https://github.com/LowPolyPhosphorus/GlassKit) **(3 days ago)**
-- [`shale`](https://github.com/LowPolyPhosphorus/shale) **(4 days ago)**
+- [`GlassKit`](https://github.com/LowPolyPhosphorus/GlassKit) **(4 days ago)**
+- [`shale`](https://github.com/LowPolyPhosphorus/shale) **(5 days ago)**
 - [`nothing-control-panel`](https://github.com/LowPolyPhosphorus/nothing-control-panel) **(1 week ago)**
 - [`haven-bounce-back`](https://github.com/argentiniandrinkcoaster/haven-bounce-back) **(2 weeks ago)**
 - [`twofold`](https://github.com/LowPolyPhosphorus/twofold) **(2 weeks ago)**
