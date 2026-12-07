@@ -7,15 +7,15 @@
 
 ## recent activity
 
-- [`shale`](https://github.com/LowPolyPhosphorus/shale) **(today)**
-- [`nothing-control-panel`](https://github.com/LowPolyPhosphorus/nothing-control-panel) **(1 day ago)**
+- [`shale`](https://github.com/LowPolyPhosphorus/shale) **(1 day ago)**
+- [`nothing-control-panel`](https://github.com/LowPolyPhosphorus/nothing-control-panel) **(2 days ago)**
 - [`GlassKit`](https://github.com/LowPolyPhosphorus/GlassKit) **(1 week ago)**
 - [`haven-bounce-back`](https://github.com/argentiniandrinkcoaster/haven-bounce-back) **(3 weeks ago)**
 - [`twofold`](https://github.com/LowPolyPhosphorus/twofold) **(3 weeks ago)**
 
 ## some stupid stuff...
 <!-- STATS_LINE -->
-I joined GitHub **2 years ago**. This year I've pushed ~ **1210 commits**, opened **5 issues**, submitted **5 pull requests** across **47 public repos**.
+I joined GitHub **2 years ago**. This year I've pushed ~ **1217 commits**, opened **5 issues**, submitted **5 pull requests** across **47 public repos**.
 
 ![C++](https://img.shields.io/badge/C++-ff8c00?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-ff8c00?style=for-the-badge&logo=python&logoColor=white)
