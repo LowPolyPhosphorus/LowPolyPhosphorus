@@ -15,9 +15,9 @@
 
 ## some stupid stuff...
 <!-- STATS_LINE -->
-I joined GitHub **2 years ago**. This year I've pushed ~ **1205 commits**, opened **5 issues**, submitted **6 pull requests** across **48 public repos**.
+I joined GitHub **2 years ago**. This year I've pushed ~ **1206 commits**, opened **5 issues**, submitted **6 pull requests** across **48 public repos**.
 
-![Rust](https://img.shields.io/badge/Rust-ff8c00?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-ff8c00?style=for-the-badge&logo=rust&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-ff8c00?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-ff8c00?style=for-the-badge&logo=python&logoColor=white)
 ![HTML](https://img.shields.io/badge/HTML5-ff8c00?style=for-the-badge&logo=html5&logoColor=white)
