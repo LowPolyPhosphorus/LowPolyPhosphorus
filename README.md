@@ -1,21 +1,21 @@
 ## current projects
 
+- [`Certain`](https://github.com/LowPolyPhosphorus/Certain) - _An all in one email client for all your addresses from all providers in one place_
 - [`GlassKit`](https://github.com/LowPolyPhosphorus/GlassKit) - _Apple-inspired design system for Windows apps. Tauri components, design tokens, shared motion physics, and real DWM glass, macOS-style visuals with native Windows behaviour._
 - [`nothing-control-panel`](https://github.com/LowPolyPhosphorus/nothing-control-panel) - __
 - [`shale`](https://github.com/LowPolyPhosphorus/shale) - _a tui version of essentially, obsidian but like rust and whatever_
-- [`twofold`](https://github.com/LowPolyPhosphorus/twofold) - _godot game._
 
 ## recent activity
 
-- [`shale`](https://github.com/LowPolyPhosphorus/shale) **(1 day ago)**
+- [`Certain`](https://github.com/LowPolyPhosphorus/Certain) **(1 day ago)**
+- [`shale`](https://github.com/LowPolyPhosphorus/shale) **(2 days ago)**
 - [`nothing-control-panel`](https://github.com/LowPolyPhosphorus/nothing-control-panel) **(1 week ago)**
 - [`GlassKit`](https://github.com/LowPolyPhosphorus/GlassKit) **(2 weeks ago)**
 - [`haven-bounce-back`](https://github.com/argentiniandrinkcoaster/haven-bounce-back) **(1 month ago)**
-- [`twofold`](https://github.com/LowPolyPhosphorus/twofold) **(1 month ago)**
 
 ## some stupid stuff...
 <!-- STATS_LINE -->
-I joined GitHub **2 years ago**. This year I've pushed ~ **1193 commits**, opened **4 issues**, submitted **6 pull requests** across **48 public repos**.
+I joined GitHub **2 years ago**. This year I've pushed ~ **1195 commits**, opened **4 issues**, submitted **6 pull requests** across **49 public repos**.
 
 ![Rust](https://img.shields.io/badge/Rust-ff8c00?style=for-the-badge&logo=rust&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-ff8c00?style=for-the-badge&logo=c%2B%2B&logoColor=white)
