@@ -7,15 +7,15 @@
 
 ## recent activity
 
+- [`Certain`](https://github.com/LowPolyPhosphorus/Certain) **(1 day ago)**
 - [`magazine`](https://github.com/acornitum/magazine) **(4 days ago)**
-- [`Certain`](https://github.com/LowPolyPhosphorus/Certain) **(5 days ago)**
 - [`shale`](https://github.com/LowPolyPhosphorus/shale) **(1 week ago)**
 - [`nothing-control-panel`](https://github.com/LowPolyPhosphorus/nothing-control-panel) **(2 weeks ago)**
 - [`GlassKit`](https://github.com/LowPolyPhosphorus/GlassKit) **(1 month ago)**
 
 ## some stupid stuff...
 <!-- STATS_LINE -->
-I joined GitHub **2 years ago**. This year I've pushed ~ **1206 commits**, opened **4 issues**, submitted **7 pull requests** across **50 public repos**.
+I joined GitHub **2 years ago**. This year I've pushed ~ **1212 commits**, opened **4 issues**, submitted **7 pull requests** across **50 public repos**.
 
 ![Rust](https://img.shields.io/badge/Rust-ff8c00?style=for-the-badge&logo=rust&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-ff8c00?style=for-the-badge&logo=c%2B%2B&logoColor=white)
