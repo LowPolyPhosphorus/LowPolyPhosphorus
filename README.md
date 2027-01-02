@@ -7,10 +7,10 @@
 
 ## recent activity
 
-- [`Certain`](https://github.com/LowPolyPhosphorus/Certain) **(5 days ago)**
+- [`Certain`](https://github.com/LowPolyPhosphorus/Certain) **(6 days ago)**
 - [`magazine`](https://github.com/acornitum/magazine) **(1 week ago)**
 - [`shale`](https://github.com/LowPolyPhosphorus/shale) **(2 weeks ago)**
-- [`nothing-control-panel`](https://github.com/LowPolyPhosphorus/nothing-control-panel) **(3 weeks ago)**
+- [`nothing-control-panel`](https://github.com/LowPolyPhosphorus/nothing-control-panel) **(4 weeks ago)**
 - [`GlassKit`](https://github.com/LowPolyPhosphorus/GlassKit) **(1 month ago)**
 
 ## some stupid stuff...
